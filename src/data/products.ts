@@ -76,11 +76,11 @@ export const products: Product[] = [
         discountPrice: 200000,
         currency: "IDR",
         description:
-            "Premium manual market analysis by admin via a private Telegram channel. Micro-market updates and precise entry positions for Gold (XAU/USD) and cryptocurrencies, with more powerful human analysis than automated signals. Subscribe monthly and get access after payment confirmation.",
+            "🎯 Manual Admin Analysis — 📊 XAUUSD / Cryptocurrency / Forex / Stock — 🔍 Micro Market • Precise Entry Position. Premium manual market analysis by admin via a private Telegram channel, with more powerful human analysis than automated signals. Subscribe monthly and get access after payment confirmation.",
         features: [
             "Manual analysis by admin — not automated",
             "Micro-market updates with precise entry positions",
-            "Gold (XAU/USD) and crypto market coverage",
+            "XAUUSD / Cryptocurrency / Forex / Stock market coverage",
             "Private Telegram channel with discussion thread on every post",
             "WhatsApp info & subscription support",
         ],
@@ -92,7 +92,7 @@ export const products: Product[] = [
         ],
         targetUsers: [
             "Traders who want manual admin analysis",
-            "Gold (XAU/USD) and crypto traders who need precise entries",
+            "XAUUSD, cryptocurrency, forex, and stock traders who need precise entries",
             "Trend Signal subscribers who want to upgrade",
             "Anyone who prefers curated signals on a private channel",
         ],
