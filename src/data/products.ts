@@ -72,8 +72,8 @@ export const products: Product[] = [
         id: "a1-signal",
         name: "A1 Signal Telegram",
         category: "Automation",
-        price: 300000,
-        discountPrice: 150000,
+        price: 400000,
+        discountPrice: 200000,
         currency: "IDR",
         description:
             "Premium manual market analysis by admin via a private Telegram channel. Micro-market updates and precise entry positions for Gold (XAU/USD) and cryptocurrencies, with more powerful human analysis than automated signals. Subscribe monthly and get access after payment confirmation.",
@@ -97,7 +97,7 @@ export const products: Product[] = [
             "Anyone who prefers curated signals on a private channel",
         ],
         notes:
-            "Ready to use. Subscription is Rp 150.000 per month. A1 Signal is a separate package and does not include Trend Signal. After payment is confirmed, your account is activated and you receive a private Telegram channel invite. No down payment required.",
+            "Ready to use. Subscription is Rp 200.000 per month. A1 Signal is a separate package and does not include Trend Signal. After payment is confirmed, your account is activated and you receive a private Telegram channel invite. No down payment required.",
         images: [
             "/images/whatsapp/A1Signal-v2.png",
         ],
