@@ -28,14 +28,14 @@ export type Product = {
 
 export const products: Product[] = [
     {
-        id: "market-signal",
-        name: "WhatsApp Market Signal",
+        id: "trend-signal",
+        name: "Trend Signal Telegram",
         category: "Automation",
         price: 200000,
         discountPrice: 100000,
         currency: "IDR",
         description:
-            "Market signal for Gold (XAU/USD) and cryptocurrencies via private channel. Support, resistance, and market summary on 15M, 30M, and 1H timeframes. Subscribe monthly and get access after payment confirmation.",
+            "Automated market signals for Gold (XAU/USD) and cryptocurrencies via a private Telegram channel. Support, resistance, and market summary on 15M, 30M, and 1H timeframes, updated regularly 24/7. Subscribe monthly and get access after payment confirmation.",
         features: [
             "Signals for XAU/USD, BTC, ETH, BNB, and SOL",
             "Timeframes: 15M · 30M · 1H",
@@ -58,7 +58,7 @@ export const products: Product[] = [
         notes:
             "Ready to use. Subscription is Rp 100.000 per month. After payment is confirmed, your account is activated and you receive a private Telegram channel invite. No down payment required.",
         images: [
-            "/images/whatsapp/wa-market.jpg",
+            "/images/whatsapp/TrendSignal.png",
             "/images/whatsapp/wa-market1.jpg",
             "/images/whatsapp/wa-market2.jpg",
             "/images/whatsapp/wa-market3.jpg",
@@ -67,6 +67,40 @@ export const products: Product[] = [
 
         ],
         videoUrl: "https://drive.google.com/file/d/1XctbXLyk6p9jTaoThlZ4_jJsZ-Cq7Y6u/preview",
+    },
+    {
+        id: "a1-signal",
+        name: "A1 Signal Telegram",
+        category: "Automation",
+        price: 300000,
+        discountPrice: 150000,
+        currency: "IDR",
+        description:
+            "Premium manual market analysis by admin via a private Telegram channel. Micro-market updates and precise entry positions for Gold (XAU/USD) and cryptocurrencies, with more powerful human analysis than automated signals. Subscribe monthly and get access after payment confirmation.",
+        features: [
+            "Manual analysis by admin — not automated",
+            "Micro-market updates with precise entry positions",
+            "Gold (XAU/USD) and crypto market coverage",
+            "Private Telegram channel with discussion thread on every post",
+            "WhatsApp info & subscription support",
+        ],
+        benefits: [
+            "More powerful analysis with human judgment",
+            "Focused entry positions instead of raw automated levels",
+            "Premium separate package for serious traders",
+            "Fast access after payment is confirmed",
+        ],
+        targetUsers: [
+            "Traders who want manual admin analysis",
+            "Gold (XAU/USD) and crypto traders who need precise entries",
+            "Trend Signal subscribers who want to upgrade",
+            "Anyone who prefers curated signals on a private channel",
+        ],
+        notes:
+            "Ready to use. Subscription is Rp 150.000 per month. A1 Signal is a separate package and does not include Trend Signal. After payment is confirmed, your account is activated and you receive a private Telegram channel invite. No down payment required.",
+        images: [
+            "/images/whatsapp/A1Signal.png",
+        ],
     },
     {
         id: "cashflow-bot",
