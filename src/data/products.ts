@@ -76,7 +76,7 @@ export const products: Product[] = [
         discountPrice: 200000,
         currency: "IDR",
         description:
-            "🎯 Manual Admin Analysis — 📊 XAUUSD / Cryptocurrency / Forex / Stock — 🔍 Micro Market • Precise Entry Position. Premium manual market analysis by admin via a private Telegram channel, with more powerful human analysis than automated signals. Subscribe monthly and get access after payment confirmation.",
+            "Premium manual market analysis by admin via a private Telegram channel. Micro-market updates and precise entry positions for XAUUSD / Cryptocurrency / Forex / Stock, with more powerful human analysis than automated signals. Subscribe monthly and get access after payment confirmation.",
         features: [
             "Manual analysis by admin — not automated",
             "Micro-market updates with precise entry positions",
