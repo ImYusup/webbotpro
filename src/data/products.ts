@@ -58,7 +58,7 @@ export const products: Product[] = [
         notes:
             "Ready to use. Subscription is Rp 100.000 per month. After payment is confirmed, your account is activated and you receive a private Telegram channel invite. No down payment required.",
         images: [
-            "/images/whatsapp/TrendSignal.png",
+            "/images/whatsapp/TrendSignal-v2.png",
             "/images/whatsapp/wa-market1.jpg",
             "/images/whatsapp/wa-market2.jpg",
             "/images/whatsapp/wa-market3.jpg",
@@ -99,7 +99,7 @@ export const products: Product[] = [
         notes:
             "Ready to use. Subscription is Rp 150.000 per month. A1 Signal is a separate package and does not include Trend Signal. After payment is confirmed, your account is activated and you receive a private Telegram channel invite. No down payment required.",
         images: [
-            "/images/whatsapp/A1Signal.png",
+            "/images/whatsapp/A1Signal-v2.png",
         ],
     },
     {
