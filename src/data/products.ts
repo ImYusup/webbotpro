@@ -102,8 +102,10 @@ export const products: Product[] = [
             "/images/whatsapp/A1Signal-v2.png",
             "/images/whatsapp/A1Signal-analysis-1.jpg",
             "/images/whatsapp/A1Signal-analysis-2.jpg",
-            "/images/whatsapp/A1Signal-chart-1.jpg",
             "/images/whatsapp/A1Signal-analysis-3.jpg",
+            "/images/whatsapp/A1Signal-chart-1.jpeg",
+            "/images/whatsapp/A1Signal-chart-2.jpeg",
+            "/images/whatsapp/A1Signal-chart-3.jpeg",
         ],
     },
     {
