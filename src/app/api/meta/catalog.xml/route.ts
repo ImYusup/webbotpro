@@ -42,6 +42,15 @@ ${BASE_URL}/products/${product.id}
 <g:image_link>
 ${image}
 </g:image_link>
+${(product.images ?? [])
+  .slice(1)
+  .map(
+    (extra) => `
+<g:additional_image_link>
+${BASE_URL}${extra}
+</g:additional_image_link>`
+  )
+  .join("")}
 
 <g:availability>in stock</g:availability>
 
