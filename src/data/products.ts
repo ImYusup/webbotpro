@@ -107,6 +107,7 @@ export const products: Product[] = [
             "/images/whatsapp/A1Signal-chart-2.jpeg",
             "/images/whatsapp/A1Signal-chart-3.jpeg",
         ],
+        videoUrl: "https://drive.google.com/file/d/1s3zHBqeYa63k8_VGLQJuh76zFgfVda9s/preview",
     },
     {
         id: "cashflow-bot",
